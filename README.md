@@ -1,4 +1,45 @@
-# EDA Streamlit Application
+# EDA with Streamlit
+
+**TR:** Parquet dosyalarını yükleyip keşifsel veri analizi (EDA) yapmanızı sağlayan Streamlit uygulaması: veri özeti, dağılımlar, korelasyon, zaman serisi, kutu grafikleri ve kullanıcı işlemlerinin CSV'ye loglanması.
+**EN:** A Streamlit app for exploratory data analysis of Parquet files: summaries, distributions, correlations, time series, boxplots and CSV operation logging.
+
+> Durum / Status: çalışan prototip / working prototype (2024).
+
+## Neden? / Why?
+- TR: Her yeni veri setinde tekrar eden EDA adımlarını tek bir arayüze toplamak.
+- EN: Consolidate repetitive EDA steps into a single reusable UI.
+
+## Hızlı Başlangıç / Quick Start
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Mimari / Architecture
+```mermaid
+flowchart LR
+  A[app.py - navigasyon] --> B[page/home.py - dosya yükleme]
+  A --> C[page/eda.py - grafikler]
+  B --> D[page/data_manager.py]
+  D --> E[models/data_model.py - tip tespiti ve özetler]
+  C --> E
+  B --> F[utils/logger.py - işlem logu CSV]
+  C --> F
+```
+
+## Teknoloji / Tech Stack
+Python, Streamlit, pandas, seaborn, Matplotlib, PyArrow.
+
+## Ekran Görüntüsü / Screenshot
+_TODO: ana sayfa ve EDA sayfası görüntüleri `docs/` altına eklenecek / add screenshots under `docs/`._
+
+## Lisans / License
+[MIT](LICENSE)
+
+---
+
+## Ayrıntılı Doküman (Orijinal) / Detailed Docs (Original)
 
 ## 📄 Description
 

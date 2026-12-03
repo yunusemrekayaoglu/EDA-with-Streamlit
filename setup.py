@@ -5,10 +5,11 @@ setup(
     version='0.1.0',
     packages=find_packages(),
     install_requires=[
-        'pandas==2.0.3',
-        'streamlit==1.21.0',
-        'seaborn==0.12.2',
-        'matplotlib==3.8.0'
+        'pandas>=2.2.2',
+        'streamlit>=1.37.1',
+        'seaborn>=0.13.2',
+        'matplotlib>=3.9.2',
+        'pyarrow>=15'
     ],
     entry_points={
         'console_scripts': [
@@ -17,8 +18,7 @@ setup(
     },
     description='A Streamlit application for Exploratory Data Analysis',
     author='Yunus Emre KAYAOGLU',
-    author_email='yunus.kayaoglu@hangikredi.com',
-    url='https://github.com/yunusemrekayaoglu/eda_stlit',
+    url='https://github.com/yunusemrekayaoglu/EDA-with-Streamlit',
     classifiers=[
         'Programming Language :: Python :: 3',
         'License :: OSI Approved :: MIT License',
