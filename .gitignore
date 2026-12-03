@@ -10,5 +10,4 @@ venv/
 *.egg-info/
 dist/
 build/
-*.csv.log
 utils/operation_logs.csv
